@@ -1,0 +1,61 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f5f7f3;color:#464646;font:17px/1.65 Rubik,"Noto Sans Devanagari",system-ui,sans-serif;display:flex;flex-direction:column;min-height:100vh}
+main{flex:1}ul{list-style:none;margin:0;padding:0}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid #ed8806;outline-offset:2px;border-radius:4px}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px 16px;z-index:99}
+[hidden]{display:none!important}
+
+/* Header and footer: the same sizes and colours as www.indiapartnernetwork.org */
+.top{background:#fff;font-size:12px;line-height:18px;position:relative;z-index:9}
+.bar{max-width:1280px;margin:auto;padding:8px 12px;display:flex;align-items:center;min-height:75px}
+.bar a{text-decoration:none}
+.home{padding:5px 0;margin-right:16px;flex:none}.home img{display:block;width:110px;height:49px;object-fit:contain}
+.menu{display:flex;margin-left:auto}
+.menu a{display:block;padding:8px;margin:0 4px;font-weight:500;color:#737373;position:relative}.menu a:hover{color:#0d487f}
+.new{position:absolute;top:4px;right:-11px;padding:2px 3px;border-radius:7px;background:#ed8a21;color:#fff;font-size:7px;line-height:10.5px}
+.lang{position:relative;margin:0 15px 0 auto;color:#212529}
+.lang summary{display:flex;align-items:center;height:32px;padding:0 12px;border:1px solid #d7d7d7;border-radius:6px;background:#fff;font-size:14px;font-weight:600;line-height:1;white-space:nowrap;cursor:pointer;list-style:none}
+.lang summary::-webkit-details-marker{display:none}.lang summary:hover{background:#f8f9fa;border-color:#198754;color:#198754}
+.lang summary span{font-size:16px;margin-right:6px}
+.panel{position:absolute;top:37px;right:0;width:260px;background:#fff;border-radius:8px;box-shadow:0 4px 12px rgba(0,0,0,.15)}
+.panel b{display:block;padding:15px;border-bottom:1px solid #eee;font-size:15px;font-weight:500;line-height:18px}
+.panel div{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:12px}
+.panel a{padding:10px 6px;border-radius:6px;background:#e1f5fe;color:#212529;text-align:center;font-size:15px;font-weight:500;line-height:1.2}
+.panel a:hover{box-shadow:0 2px 8px rgba(0,0,0,.1)}.panel a[aria-current]{background:#f5f5f5;box-shadow:0 0 0 3px #4285f4}
+.panel small{display:block;margin-top:3px;font-size:11px;font-weight:400;color:#666}
+.join{display:flex;gap:8px}
+.join a{height:32px;padding:8px 24px;border:1px solid #0d487f;border-radius:4px;color:#0d487f;font-weight:500;line-height:14px;text-align:center;white-space:nowrap}
+.join a+a{background:#0d487f;color:#fff}.join a+a:hover{background:#0b3d6c}
+.burger{display:none;width:56px;height:40px;margin-left:8px;padding:0;border:0;background:none;place-items:center}
+.burger svg{width:30px;height:30px;stroke:#737373;stroke-width:2;stroke-linecap:round;fill:none}.burger .shut{display:none}
+
+.foot{background:#fff;color:#000;font-size:14px;line-height:21px;position:relative}
+.foot a{color:inherit;text-decoration:none}.foot .grid a:hover{color:#e99222}
+.grid{display:grid;align-items:start;gap:16px 34px;padding:40px 36px 32px;grid-template-columns:minmax(0,1.9fr) repeat(3,minmax(0,1fr)) minmax(0,1.4fr);grid-template-areas:"brand l1 l2 l3 contact" "about l1 l2 l3 contact"}
+.brand{grid-area:brand}.brand img{display:block;width:150px;height:67px}
+.about{grid-area:about;max-width:420px}.about p{margin:0}.about p+p{margin-top:16px}.foot .about a{font-weight:700;text-decoration:underline}.about b{font-weight:700}
+.l1{grid-area:l1}.l2{grid-area:l2}.l3{grid-area:l3}.l1,.l2,.l3{margin-top:40px}.grid li+li{margin-top:14px}
+.contact{grid-area:contact;align-self:center}.foot .mail{display:inline-flex;align-items:center;gap:7px;color:#e99222}
+.social{display:flex;gap:8px;margin-top:16px}.grid .social li{margin:0;transition:transform .6s}.social li:hover{transform:translateY(-5px)}.social a{display:block}.social svg{display:block;fill:#696969}
+.facebook:hover,.email:hover{fill:#1877f2!important}.linkedin:hover{fill:#0a66c2!important}.instagram:hover{fill:#cd486b!important}.twitter:hover{fill:#00acee!important}
+.copy{background:#107c41;color:#fff;font-size:10px;line-height:15px;padding:8px 12px;text-align:center;text-transform:uppercase}
+.up{position:fixed;right:30px;bottom:20px;z-index:8;display:flex;align-items:center;gap:10px;height:48px;padding:15px 48px;border:0;border-radius:800px;background:#696969;color:#fff;font-size:12px;line-height:18px;box-shadow:0 4px 10px rgba(0,0,0,.2)}
+.up svg{width:12px}
+
+@media(max-width:1199.98px){.grid{padding-inline:24px;grid-template-columns:minmax(0,1.6fr) repeat(3,minmax(0,1fr));grid-template-areas:"brand l1 l2 l3" "about l1 l2 l3" "contact contact contact contact"}.contact{margin-top:8px}}
+@media(max-width:991.98px){
+ .bar{flex-wrap:wrap}.burger{display:grid}
+ .menu,.join{order:9;width:100%;display:none}.open .menu{display:grid;justify-content:center;margin:24px 0 8px;counter-reset:n}.open .join{display:flex;flex-direction:column;align-items:center;gap:12px;margin:16px 0}
+ .menu a{margin:0;padding:8px 0;height:76px;font-size:22px;line-height:60px;white-space:nowrap;color:#696969;counter-increment:n}.menu a::before{line-height:1;content:counter(n,decimal-leading-zero);font-size:40px;color:#156aea;opacity:.1;margin-right:10px}.menu a:first-child::before{margin-right:18px}
+ .new{position:relative;display:inline-block;top:-12px;right:auto}
+ .join a{width:110px}.open .burger svg{display:none}.open .burger .shut{display:block;width:32px;height:32px;padding:9px;border-radius:50%;background:#ec7f7f;stroke:#fff;stroke-width:4}
+}
+@media(max-width:767.98px){
+ .lang{margin-right:0}
+ .grid{gap:20px 16px;padding:28px 20px 24px;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);grid-template-areas:"brand brand" "about l1" "about l2" "about l3" "contact contact"}
+ .about{max-width:none}.about p+p{margin-top:20px}.l1,.l2,.l3{margin-top:0}.grid li+li{margin-top:4px}
+ .contact{margin-top:4px;justify-self:center}.social{justify-content:center;margin-top:6px}
+}
+@media(max-width:575.98px){.l1,.l2,.l3{font-size:13px;line-height:19.5px}.up{position:absolute;top:-23px;bottom:auto;right:calc(50% - 22.5px);width:45px;height:45px;padding:0;justify-content:center}.up span{position:absolute;left:-999px}.up svg{width:18px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
