@@ -4,6 +4,7 @@ const fs=require('fs'),path=require('path'),http=require('http'),{chromium}=requ
 const [dir,file]=process.argv.slice(2).map(p=>path.resolve(p));let bad=0,n=0;const ok=(c,m)=>{n++;if(!c){bad++;console.log('FAIL',m)}};
 // The site is served under the same path as its real address, so a link that only works at the top of a domain fails here.
 const BASEPATH=new URL(BASE).pathname;
+const PAGES=2*(terms.length+1);
 const TYPE={html:'text/html; charset=utf-8',css:'text/css',js:'text/javascript',png:'image/png',woff2:'font/woff2',ico:'image/x-icon',xml:'application/xml',txt:'text/plain'};
 const server=http.createServer((q,r)=>{const u=decodeURIComponent(q.url.split('?')[0]);if(!u.startsWith(BASEPATH)){r.writeHead(404);return r.end()}let f=path.join(dir,'/',u.slice(BASEPATH.length));if(f.endsWith('/'))f+='index.html';fs.readFile(f,(e,b)=>{r.writeHead(e?404:200,{'content-type':TYPE[f.split('.').pop()]||'text/plain'});r.end(e?'':b)})});
 
@@ -21,8 +22,8 @@ async function plain(b,root){const cx=await b.newContext({javaScriptEnabled:fals
   ok(!/undefined|\{[tnqu]\}|\[object/.test(m.shown+m.title+m.desc),'raw text '+at);ok(!(m.links.some(h=>/index\.html/.test(h))),'tidy links '+at);
   if(!t)for(const x of terms)ok(m.links.includes(root+(l=='en'?'':l+'/')+x.id+'/'),`${at} does not link to ${x.id}`);
   await check(local(m.img),'preview');for(const h of m.links)await check(h.split('#')[0],'link on '+at)}
- ok(titles.size==42&&descs.size==42,`${titles.size} titles and ${descs.size} descriptions, all should differ`);
- const map=await fetch(root+'sitemap.xml').then(r=>r.text()),locs=[...map.matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]);ok(locs.length==42,'sitemap has '+locs.length);for(const u of locs)await check(local(u),'sitemap');
+ ok(titles.size==PAGES&&descs.size==PAGES,`${titles.size} titles and ${descs.size} descriptions, all should differ`);
+ const map=await fetch(root+'sitemap.xml').then(r=>r.text()),locs=[...map.matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]);ok(locs.length==PAGES,'sitemap has '+locs.length);for(const u of locs)await check(local(u),'sitemap');
  ok((await fetch(root+'robots.txt').then(r=>r.text())).includes(`Sitemap: ${BASE}sitemap.xml`),'robots.txt');await cx.close()}
 
 // The page of one term, in a browser with JavaScript
@@ -36,7 +37,7 @@ async function pages(b,u,one){const cx=await b.newContext(),errs=[];await cx.gra
  await p.goto(one?u+'#theory-of-change/':u+'theory-of-change/');await H('en','theory-of-change');await p.click('.vs a');await H('en','logframe');await p.goBack();await H('en','theory-of-change');
  await p.click('.lang summary');await p.click('.lang a[lang=hi]');await H('hi','theory-of-change');
  await p.click('.link');await p.waitForTimeout(80);ok(await p.textContent('.said')==W.hi.copied,'copied note on a term page');if(!one)ok(await p.evaluate(()=>navigator.clipboard.readText())==BASE+'hi/theory-of-change/','copied link on a term page');
- await p.click('.back');await H('hi','');ok(await p.locator('.list>li').count()==20&&await p.locator('.list>li.open').count()==0,'all terms');
+ await p.click('.back');await H('hi','');ok(await p.locator('.list>li').count()==terms.length&&await p.locator('.list>li.open').count()==0,'all terms');
  // a term's name opens it here on a click, and is a true link for a new tab
  const [tab]=await Promise.all([cx.waitForEvent('page'),p.click('.head [data-t=fcra]',{modifiers:['Control']})]);await tab.waitForLoadState();ok(await tab.textContent('h1')=='FCRA'&&await tab.locator('.cols').count()==1,'new tab opens the term page');await tab.close();ok(await p.locator('.list>li.open').count()==0,'and leaves the list alone');
  await p.focus('.head [data-t=fcra]');await p.keyboard.press('Space');ok(await p.locator('#t-fcra.open').count()==1,'space bar opens');
@@ -58,12 +59,13 @@ for(const l of ['','hi/'])for(const id of ['',...terms.map(t=>t.id)]){await nav(
   await p.mouse.click(X,Y);ok(await x()==want,`${w} ${id} arrow click should give ${want}`);await p.waitForTimeout(200)}}
  await p.close()}));
 // search: [language, typed, first result]
-const S=[['','12AB','12a-registration'],['','12 a','12a-registration'],['','admin costs','overheads'],['','DPDP','personal-data'],['','upyogita','utilisation-certificate'],['','UC','utilisation-certificate'],['','what is outcome','outcome'],['','outcom','outcome'],['','utilization certificate','utilisation-certificate'],['','thoery of change','theory-of-change'],['','ToC','theory-of-change'],['','overhed','overheads'],['','80 G','80g-approval'],['','foreign funding','fcra'],['','csr kya hai','csr'],['','SSE','social-stock-exchange'],['','log frame','logframe'],['','flexible funding','unrestricted-funding'],['hi','प्रशासनिक खर्च','overheads'],['hi','upyogita','utilisation-certificate'],['hi','आउटकम क्या है','outcome'],['hi','निजी डाटा','personal-data'],['hi','एफसीआरए','fcra'],['hi','baseline','baseline'],['hi','लॉगफ्रेम','logframe']];
+const S=[['','12AB','12a-registration'],['','12 a','12a-registration'],['','admin costs','overheads'],['','DPDP','dpdp'],['','PII','personal-data'],['','10BE','form-10be'],['','form 114','form-10be'],['','M&E','mel'],['','POSH','posh-policy'],['','audit','statutory-audit'],['','darpan id','ngo-darpan'],['','donor database','crm'],['','board of trustees','governing-board'],['','salary benchmarking','pay-benchmarking'],['','ZCZP','zczp'],['','csr1','csr-1'],['hi','ऑडिट','statutory-audit'],['hi','दर्पण','ngo-darpan'],['hi','डेटा सुरक्षा','dpdp'],['hi','swayamsevak','volunteer-management'],['','upyogita','utilisation-certificate'],['','UC','utilisation-certificate'],['','what is outcome','outcome'],['','outcom','outcome'],['','utilization certificate','utilisation-certificate'],['','thoery of change','theory-of-change'],['','ToC','theory-of-change'],['','overhed','overheads'],['','80 G','80g-approval'],['','foreign funding','fcra'],['','csr kya hai','csr'],['','SSE','social-stock-exchange'],['','log frame','logframe'],['','flexible funding','unrestricted-funding'],['hi','प्रशासनिक खर्च','overheads'],['hi','upyogita','utilisation-certificate'],['hi','आउटकम क्या है','outcome'],['hi','निजी डाटा','personal-data'],['hi','एफसीआरए','fcra'],['hi','baseline','baseline'],['hi','लॉगफ्रेम','logframe']];
 for(const [l,q,id] of S){await nav('csr');await nav(l);await p.fill('#q',q);const g=await p.evaluate(()=>[...document.querySelectorAll('.head h2 a')].map(b=>b.dataset.t));ok(g[0]==id,`search "${q}" gave ${g.slice(0,4)||'nothing'}`)}
+for(const l of ['','hi']){await nav(l);for(const t of terms){const q=t[l||'en'].name;await p.fill('#q',q);const g=await p.evaluate(()=>[...document.querySelectorAll('.head h2 a')].map(b=>b.dataset.t));ok(g[0]==t.id,`its own name "${q}" gave ${g.slice(0,4)||'nothing'}`)}}
 for(const q of ['zebra','<img src=x onerror=alert(1)>','(((']){await nav('');await p.fill('#q',q);ok(await p.locator('.none').count()==1,'no result for '+q);ok(await p.locator('#out img').count()==0,'escaped')}
 ok((await p.locator('.none a').getAttribute('href')).startsWith('mailto:info@'),'suggest link');
-await p.click('#clear');ok(await p.locator('.list>li').count()==20,'clear shows all');
-let sum=0;for(const a of ['prog','fund','law','money']){await p.click(`[data-a=${a}]`);const c=await p.locator('.list>li').count();sum+=c;ok(c>0&&await p.getAttribute(`[data-a=${a}]`,'aria-pressed')=='true','filter '+a)}ok(sum==20,'filters add up to 20');await p.click('[data-a=""]');
+await p.click('#clear');ok(await p.locator('.list>li').count()==terms.length,'clear shows all');
+let sum=0;for(const a of Object.keys(W.en.areas)){await p.click(`[data-a=${a}]`);const c=await p.locator('.list>li').count();sum+=c;ok(c>0&&await p.getAttribute(`[data-a=${a}]`,'aria-pressed')=='true','filter '+a)}ok(sum==terms.length,'filters add up to '+sum);await p.click('[data-a=""]');
 for(const l of ['en','hi']){await nav(l=='en'?'':'hi');for(const t of W[l].tryList){await p.click(`.try button:text-is("${t}")`);ok(await p.locator('.list>li').count()>0,'try '+t);await p.click('#clear')}}
 // A to Z
 await nav('');await p.click('[data-a=""]');ok(await p.locator('#az button').count()==27,'27 letters');
@@ -81,7 +83,7 @@ await tap('theory-of-change');await p.locator('#b-theory-of-change .vs a').scrol
 // a link to a term that a search or filter hides still opens it
 await nav('');await p.fill('#q','theory of change');ok(!hash(),'search clears the address');await tap('theory-of-change');await p.click('#b-theory-of-change .vs a');await p.waitForTimeout(80);ok(await isOpen('logframe')&&await p.inputValue('#q')=='','link leaves the search');
 await p.goto('about:blank');await p.goto(u+'#utilisation-certificate');await p.waitForTimeout(400);ok(await isOpen('utilisation-certificate')&&await p.evaluate(()=>{const y=document.getElementById('t-utilisation-certificate').getBoundingClientRect().top;return y>=0&&y<60}),'shared link opens at its term');
-await nav('nothing-here');ok(await p.locator('.list>li').count()==20,'unknown term shows the list');
+await nav('nothing-here');ok(await p.locator('.list>li').count()==terms.length,'unknown term shows the list');
 await nav('fcra');await p.click('.lang summary');await p.click('.lang a[lang=hi]');await p.waitForTimeout(80);ok(p.url()==full('hi/fcra')&&await isOpen('fcra'),'switch keeps term');await p.click('.lang summary');await p.keyboard.press('Escape');ok(!await p.evaluate(()=>document.querySelector('.lang').open),'escape closes');
 if(!one)await cx.grantPermissions(['clipboard-read','clipboard-write']);await p.click('#b-fcra .link');await p.waitForTimeout(100);if(!one)ok(await p.evaluate(()=>navigator.clipboard.readText())==BASE+'hi/fcra/','copied link');ok(await p.textContent('#b-fcra .said')==W.hi.copied,'copied note');
 ok(await p.locator('a[href*="wa.me"]').count()==0,'no WhatsApp button');

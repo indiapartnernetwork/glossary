@@ -17,7 +17,7 @@ function off(a,b,max){ // how many typing slips apart two words are: a letter wr
 function word(w,text){let best=0;for(const x of text.split(' ')){if(x==w)return 3;if(x.startsWith(w)&&w.length>1)best=Math.max(best,2);else if(w.length>(w>'~'?3:4)&&!/\d/.test(w)&&off(w,x,w.length>7?2:1)<=(w.length>7?2:1))best=Math.max(best,1)}return best}
 function search(s){let all=clean(s);if(!all)return[];let ws=all.split(' ').filter(w=>!FILL.has(w));if(!ws.length)ws=all.split(' ');const k=ws.join(' ');
  return index.map(e=>{let n=0;
-  for(const [f,v] of [[e.name,100],[e.also,80]])for(const x of f){if(x==k)n+=v*3;else if(x.startsWith(k))n+=v}
+  for(const [f,v] of [[e.name,100],[e.also,80]])for(const x of f){if(x==k)n+=v*9;else if(x.startsWith(k))n+=v}
   if((' '+e.find+' ').includes(' '+k+' '))n+=60;
   for(const w of ws){const s=Math.max(...e.name.map(x=>word(w,x)*10),...e.also.map(x=>word(w,x)*8),word(w,e.find)*5,word(w,e.text)==3?4:0);if(!s)return{n:0};n+=s}
   return{n,id:e.id}}).filter(r=>r.n).sort((a,b)=>b.n-a.n).map(r=>r.id)}
