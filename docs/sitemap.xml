@@ -50,6 +50,55 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/logframe/"/>
  </url>
  <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/impact/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/impact/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/impact/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/impact/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/needs-assessment/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/needs-assessment/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/needs-assessment/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/needs-assessment/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/mel/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/mel/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/mel/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/mel/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/endline/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/endline/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/endline/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/endline/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/impact-assessment/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/impact-assessment/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/impact-assessment/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/impact-assessment/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/sroi/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/sroi/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/sroi/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/sroi/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/impact-report/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/impact-report/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/impact-report/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/impact-report/"/>
+ </url>
+ <url>
   <loc>https://indiapartnernetwork.github.io/glossary/csr/</loc>
   <lastmod>2026-12-26</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/csr/"/>
@@ -71,11 +120,53 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/due-diligence/"/>
  </url>
  <url>
-  <loc>https://indiapartnernetwork.github.io/glossary/donor-retention/</loc>
+  <loc>https://indiapartnernetwork.github.io/glossary/case-for-support/</loc>
   <lastmod>2026-12-26</lastmod>
-  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/donor-retention/"/>
-  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/donor-retention/"/>
-  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/donor-retention/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/case-for-support/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/case-for-support/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/case-for-support/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/concept-note/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/concept-note/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/concept-note/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/concept-note/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/crowdfunding/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/crowdfunding/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/crowdfunding/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/crowdfunding/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/donor-pipeline/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/donor-pipeline/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/donor-pipeline/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/donor-pipeline/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/donor-segmentation/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/donor-segmentation/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/donor-segmentation/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/donor-segmentation/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/hni/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/hni/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/hni/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/hni/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/payroll-giving/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/payroll-giving/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/payroll-giving/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/payroll-giving/"/>
  </url>
  <url>
   <loc>https://indiapartnernetwork.github.io/glossary/social-stock-exchange/</loc>
@@ -99,6 +190,13 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/personal-data/"/>
  </url>
  <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/dpdp/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/dpdp/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/dpdp/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/dpdp/"/>
+ </url>
+ <url>
   <loc>https://indiapartnernetwork.github.io/glossary/fcra/</loc>
   <lastmod>2026-12-26</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/fcra/"/>
@@ -118,6 +216,62 @@
   <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/80g-approval/"/>
   <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/80g-approval/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/80g-approval/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/csr-1/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/csr-1/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/csr-1/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/csr-1/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/ngo-darpan/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/ngo-darpan/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/ngo-darpan/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/ngo-darpan/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/section-8-company/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/section-8-company/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/section-8-company/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/section-8-company/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/trust/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/trust/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/trust/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/trust/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/society/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/society/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/society/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/society/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/form-10be/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/form-10be/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/form-10be/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/form-10be/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/posh-policy/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/posh-policy/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/posh-policy/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/posh-policy/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/zczp/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/zczp/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/zczp/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/zczp/"/>
  </url>
  <url>
   <loc>https://indiapartnernetwork.github.io/glossary/overheads/</loc>
@@ -141,11 +295,130 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/utilisation-certificate/"/>
  </url>
  <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/restricted-funding/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/restricted-funding/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/restricted-funding/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/restricted-funding/"/>
+ </url>
+ <url>
   <loc>https://indiapartnernetwork.github.io/glossary/unrestricted-funding/</loc>
   <lastmod>2026-12-26</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/unrestricted-funding/"/>
   <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/unrestricted-funding/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/unrestricted-funding/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/cash-flow/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/cash-flow/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/cash-flow/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/cash-flow/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/statutory-audit/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/statutory-audit/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/statutory-audit/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/statutory-audit/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/internal-controls/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/internal-controls/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/internal-controls/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/internal-controls/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/reserves/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/reserves/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/reserves/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/reserves/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/budget-variance/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/budget-variance/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/budget-variance/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/budget-variance/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/governing-board/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/governing-board/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/governing-board/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/governing-board/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/conflict-of-interest/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/conflict-of-interest/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/conflict-of-interest/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/conflict-of-interest/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/strategic-plan/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/strategic-plan/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/strategic-plan/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/strategic-plan/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/succession-planning/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/succession-planning/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/succession-planning/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/succession-planning/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/capacity-building/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/capacity-building/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/capacity-building/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/capacity-building/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/safeguarding/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/safeguarding/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/safeguarding/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/safeguarding/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/pay-benchmarking/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/pay-benchmarking/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/pay-benchmarking/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/pay-benchmarking/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/performance-review/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/performance-review/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/performance-review/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/performance-review/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/volunteer-management/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/volunteer-management/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/volunteer-management/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/volunteer-management/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/crm/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/crm/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/crm/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/crm/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/mis/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/mis/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/mis/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/mis/"/>
  </url>
  <url>
   <loc>https://indiapartnernetwork.github.io/glossary/hi/</loc>
@@ -197,6 +470,55 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/logframe/"/>
  </url>
  <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/hi/impact/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/impact/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/impact/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/impact/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/hi/needs-assessment/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/needs-assessment/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/needs-assessment/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/needs-assessment/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/hi/mel/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/mel/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/mel/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/mel/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/hi/endline/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/endline/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/endline/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/endline/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/hi/impact-assessment/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/impact-assessment/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/impact-assessment/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/impact-assessment/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/hi/sroi/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/sroi/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/sroi/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/sroi/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/hi/impact-report/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/impact-report/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/impact-report/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/impact-report/"/>
+ </url>
+ <url>
   <loc>https://indiapartnernetwork.github.io/glossary/hi/csr/</loc>
   <lastmod>2026-12-26</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/csr/"/>
@@ -218,11 +540,53 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/due-diligence/"/>
  </url>
  <url>
-  <loc>https://indiapartnernetwork.github.io/glossary/hi/donor-retention/</loc>
+  <loc>https://indiapartnernetwork.github.io/glossary/hi/case-for-support/</loc>
   <lastmod>2026-12-26</lastmod>
-  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/donor-retention/"/>
-  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/donor-retention/"/>
-  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/donor-retention/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/case-for-support/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/case-for-support/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/case-for-support/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/hi/concept-note/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/concept-note/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/concept-note/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/concept-note/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/hi/crowdfunding/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/crowdfunding/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/crowdfunding/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/crowdfunding/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/hi/donor-pipeline/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/donor-pipeline/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/donor-pipeline/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/donor-pipeline/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/hi/donor-segmentation/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/donor-segmentation/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/donor-segmentation/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/donor-segmentation/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/hi/hni/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/hni/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/hni/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/hni/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/hi/payroll-giving/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/payroll-giving/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/payroll-giving/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/payroll-giving/"/>
  </url>
  <url>
   <loc>https://indiapartnernetwork.github.io/glossary/hi/social-stock-exchange/</loc>
@@ -246,6 +610,13 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/personal-data/"/>
  </url>
  <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/hi/dpdp/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/dpdp/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/dpdp/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/dpdp/"/>
+ </url>
+ <url>
   <loc>https://indiapartnernetwork.github.io/glossary/hi/fcra/</loc>
   <lastmod>2026-12-26</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/fcra/"/>
@@ -265,6 +636,62 @@
   <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/80g-approval/"/>
   <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/80g-approval/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/80g-approval/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/hi/csr-1/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/csr-1/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/csr-1/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/csr-1/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/hi/ngo-darpan/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/ngo-darpan/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/ngo-darpan/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/ngo-darpan/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/hi/section-8-company/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/section-8-company/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/section-8-company/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/section-8-company/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/hi/trust/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/trust/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/trust/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/trust/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/hi/society/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/society/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/society/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/society/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/hi/form-10be/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/form-10be/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/form-10be/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/form-10be/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/hi/posh-policy/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/posh-policy/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/posh-policy/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/posh-policy/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/hi/zczp/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/zczp/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/zczp/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/zczp/"/>
  </url>
  <url>
   <loc>https://indiapartnernetwork.github.io/glossary/hi/overheads/</loc>
@@ -288,10 +715,129 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/utilisation-certificate/"/>
  </url>
  <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/hi/restricted-funding/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/restricted-funding/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/restricted-funding/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/restricted-funding/"/>
+ </url>
+ <url>
   <loc>https://indiapartnernetwork.github.io/glossary/hi/unrestricted-funding/</loc>
   <lastmod>2026-12-26</lastmod>
   <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/unrestricted-funding/"/>
   <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/unrestricted-funding/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/unrestricted-funding/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/hi/cash-flow/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/cash-flow/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/cash-flow/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/cash-flow/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/hi/statutory-audit/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/statutory-audit/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/statutory-audit/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/statutory-audit/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/hi/internal-controls/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/internal-controls/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/internal-controls/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/internal-controls/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/hi/reserves/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/reserves/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/reserves/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/reserves/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/hi/budget-variance/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/budget-variance/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/budget-variance/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/budget-variance/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/hi/governing-board/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/governing-board/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/governing-board/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/governing-board/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/hi/conflict-of-interest/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/conflict-of-interest/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/conflict-of-interest/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/conflict-of-interest/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/hi/strategic-plan/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/strategic-plan/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/strategic-plan/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/strategic-plan/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/hi/succession-planning/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/succession-planning/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/succession-planning/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/succession-planning/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/hi/capacity-building/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/capacity-building/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/capacity-building/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/capacity-building/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/hi/safeguarding/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/safeguarding/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/safeguarding/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/safeguarding/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/hi/pay-benchmarking/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/pay-benchmarking/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/pay-benchmarking/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/pay-benchmarking/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/hi/performance-review/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/performance-review/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/performance-review/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/performance-review/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/hi/volunteer-management/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/volunteer-management/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/volunteer-management/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/volunteer-management/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/hi/crm/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/crm/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/crm/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/crm/"/>
+ </url>
+ <url>
+  <loc>https://indiapartnernetwork.github.io/glossary/hi/mis/</loc>
+  <lastmod>2026-12-26</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://indiapartnernetwork.github.io/glossary/mis/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://indiapartnernetwork.github.io/glossary/hi/mis/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://indiapartnernetwork.github.io/glossary/mis/"/>
  </url>
 </urlset>
