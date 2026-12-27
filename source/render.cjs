@@ -12,6 +12,7 @@ const rel=(from,to)=>'../'.repeat(from.split('/').length-1)+to||'./';
 const by=l=>[...terms].sort((a,b)=>a[l].name.localeCompare(b[l].name,l,{numeric:true}));
 const letter=(t,l)=>{const c=t[l].name[0].toUpperCase();return/\d/.test(c)?'#':c};
 // Other names. The Hindi pages always show the English name too, because that is the one on most forms.
+const inEnglish=(s,l)=>l!='en'&&/^[\x20-\x7E]+$/.test(s)?`<span lang="en">${s}</span>`:s; // so that a screen reader says it in English
 const others=(t,l)=>{const e=t[l];return l!='en'&&!e.also.concat(e.name).includes(t.en.name)?[t.en.name,...e.also]:e.also};
 
 const top=(l,id,here)=>{const T=words[l];return `<div class="bar"><a class="home" href="${IPN}"><img src="${rel(here,'assets/header-logo.png')}" width="110" height="49" alt="India Partner Network"></a>
@@ -28,7 +29,7 @@ const foot=(l,here)=>{const T=SHARED[l],mail='mailto:info@indiapartnernetwork.or
 function body(t,l,H,link){const W=words[l],e=t[l];
  const date=new Date(t.checked+'T00:00:00').toLocaleDateString(l=='hi'?'hi-IN-u-nu-latn':'en-IN',{day:'numeric',month:'long',year:'numeric'});
  const h=s=>`<${H}>${s}</${H}>`,other=([id,x])=>{if(id)return`<li><a href="${link(id)}">${term(id)[l].name}</a>${W.colon}${x}</li>`;const k=x.indexOf(': ');return`<li><b>${x.slice(0,k)}</b>${x.slice(k)}</li>`};
- return `<div class="tools"><p class="also">${W.also}${W.colon}<b>${others(t,l).join(', ')}</b></p><button type="button" class="link" data-u="${BASE+where(l,t.id)}">${svg('<path d="M9 15L15 9M8 11L5.500 13.500A3.500 3.500 0 0 0 10.500 18.500L13 16M11 8L13.500 5.500A3.500 3.500 0 0 1 18.500 10.500L16 13"/>')}${W.copy}</button><p class="said" role="status"></p></div>
+ return `<div class="tools"><p class="also">${W.also}${W.colon}<b>${others(t,l).map(s=>inEnglish(s,l)).join(', ')}</b></p><button type="button" class="link" data-u="${BASE+where(l,t.id)}">${svg('<path d="M9 15L15 9M8 11L5.500 13.500A3.500 3.500 0 0 0 10.500 18.500L13 16M11 8L13.500 5.500A3.500 3.500 0 0 1 18.500 10.500L16 13"/>')}${W.copy}</button><p class="said" role="status"></p></div>
 <div class="cols"><div class="main"><section>${h(W.means)}<p>${e.means}</p></section>
 <section class="eg">${h(W.eg)}<p>${e.eg}</p></section>
 ${e.changed?`<section class="new2">${h(W.changed)}<p>${e.changed.join(' ')}</p></section>`:''}
@@ -39,17 +40,17 @@ ${e.changed?`<section class="new2">${h(W.changed)}<p>${e.changed.join(' ')}</p><
 
 const suggest=l=>'mailto:info@indiapartnernetwork.org?subject='+encodeURIComponent('IPN Glossary: '+words[l].suggest);
 function row(t,l,first,here){const e=t[l],all=others(t,l),few=all!=e.also?[t.en.name]:e.also.slice(0,2);
- return `<li id="${t.id}"${first?' class="first"':''} data-a="${t.area}"><div class="letter" aria-hidden="true">${first}</div><div class="item"><div class="head"><div><h2><a href="${rel(here,where(l,t.id))}" data-t="${t.id}">${e.name}</a></h2><small>${few.join(' · ')}</small></div><p class="plain">${e.plain}</p>${svg('<path d="M5 9L12 16L19 9"/>','go')}</div><div class="body" id="b-${t.id}">${body(t,l,'h3',id=>'#'+id)}</div></div></li>`}
+ return `<li id="${t.id}"${first?' class="first"':''} data-a="${t.area}"><div class="letter" aria-hidden="true">${first}</div><div class="item"><div class="head"><div><h2><a href="${rel(here,where(l,t.id))}" data-t="${t.id}">${e.name}</a></h2><small>${few.map(s=>inEnglish(s,l)).join(' · ')}</small></div><p class="plain">${e.plain}</p>${svg('<path d="M5 9L12 16L19 9"/>','go')}</div><div class="body" id="b-${t.id}">${body(t,l,'h3',id=>'#'+id)}</div></div></li>`}
 function glossary(l){const W=words[l],here=where(l),list=by(l),has=list.map(t=>letter(t,l));
  // A to Z: every English letter, greyed out if it has no term; in Hindi, only the letters that have one.
  const az=l=='en'?['#',...'ABCDEFGHIJKLMNOPQRSTUVWXYZ']:[...new Set(has)];
  // What the search looks through, in both languages
  const index=list.map(t=>({id:t.id,name:langs.map(k=>t[k].name),also:langs.flatMap(k=>t[k].also),find:t.find,text:langs.map(k=>t[k].plain).join(' ')}));
- const say=Object.fromEntries(['title','count','found','none','noneHelp','suggest'].map(k=>[k,W[k]]));
+ const say=Object.fromEntries(['title','count','found','near','none','noneHelp','suggest'].map(k=>[k,W[k]]));
  return `<div class="band"><div class="w"><h1 tabindex="-1">${W.h}</h1><p class="lead">${W.p}</p>
 <div class="find" role="search">${svg('<circle cx="10.500" cy="10.500" r="6.500"/><path d="M15.500 15.500L21 21"/>')}<input type="search" id="q" aria-label="${W.search}" placeholder="${W.search}" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><button type="button" id="clear" aria-label="${W.clear}" hidden>×</button></div>
 <p class="try">${W.tries}${W.colon.trim()}${W.tryList.map(t=>`<button type="button">${t}</button>`).join('')}</p></div></div>
-<div class="w"><div class="az" id="az" role="group" aria-label="${W.jump}">${az.map(c=>`<button type="button" data-l="${c}"${has.includes(c)?'':' disabled'}>${c}</button>`).join('')}</div>
+<a class="skip" href="#out" id="past">${W.past}</a><div class="w"><div class="az" id="az" role="group" aria-label="${W.jump}">${az.map(c=>`<button type="button" data-l="${c}"${has.includes(c)?'':' disabled'}>${c}</button>`).join('')}</div>
 <div class="chips" role="group" aria-label="${W.filter}">${['',...Object.keys(W.areas)].map(a=>`<button type="button" data-a="${a}" aria-pressed="${!a}">${a?W.areas[a]:W.all}</button>`).join('')}</div>
 <p class="count" id="count" role="status">${W.count[1].replace('{n}',list.length)}</p><div id="out"><ul class="list">${list.map((t,i)=>row(t,l,has[i]==has[i-1]?'':has[i],here)).join('\n')}</ul></div>
 <p class="ask" style="margin:0"><span>${W.suggestLine}</span><a href="${suggest(l)}">${W.suggest}</a></p></div>

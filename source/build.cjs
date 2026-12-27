@@ -4,7 +4,7 @@ const fs=require('fs'),path=require('path'),crypto=require('crypto');const [out,
 if(!out){console.error('Say where the site should go: node build.cjs ../docs ../review.html');process.exit(1)}
 const {page,frame,terms,words,langs,where}=require('./render.cjs'),{BASE,LIVE}=require('./site.cjs');
 // Checks: the build stops if an entry is incomplete.
-const ids=new Set(terms.map(t=>t.id)),bad=[],taken=['main','menu','top','foot','note','skip','q','az','clear','count','out','data','assets',...langs];if(ids.size!=terms.length)bad.push('two terms share an id');
+const ids=new Set(terms.map(t=>t.id)),bad=[],taken=['main','menu','top','foot','note','skip','past','q','az','clear','count','out','data','assets',...langs];if(ids.size!=terms.length)bad.push('two terms share an id');
 if(!BASE.endsWith('/'))bad.push('site.cjs: the address must end in a slash');
 for(const t of terms){if(taken.includes(t.id)||!/^[a-z0-9-]+$/.test(t.id))bad.push(t.id+': cannot be used as an address');if(!t.src.length||!t.checked)bad.push(t.id+': no source or date');for(const l of langs){const e=t[l];
  for(const k of ['name','also','plain','means','eg','vs','where','next'])if(!e||!e[k]||!e[k].length)bad.push(`${t.id} (${l}): no ${k}`);
